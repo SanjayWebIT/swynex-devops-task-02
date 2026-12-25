@@ -1,0 +1,6 @@
+
+test_id,test_case,expected_result,observed_result,status
+T01,Valid CSV with 24 records,Validation passes with 24 records,Validation passed with 24 records,PASS
+T02,Empty CSV file,Validation fails with empty file message,Validation failed with empty file message,PASS
+T03,Missing CSV file,Validation fails with file not found message,Validation failed with file not found message,PASS
+T04,Negative duration value,Validation fails because duration cannot be negative,Validation failed because duration cannot be negative,PASS
