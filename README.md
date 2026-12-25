@@ -26,7 +26,7 @@ The goal is to create a basic Continuous Integration (CI) pipeline that checks c
 
 ## Project Structure
 
-text
+```text
 swynex-devops-task-02/
 │
 ├── .github/
